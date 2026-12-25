@@ -1,0 +1,8 @@
+{
+  "name": "I Want",
+  "short_name": "I Want",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3efe6",
+  "theme_color": "#1f6f62"
+}
